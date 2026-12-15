@@ -1,0 +1,22 @@
+{
+  "name": "libraries/data-export",
+  "description": "data export library",
+  "autoload": {
+    "psr-4": {
+      "ExportEngine\\": "src"
+    }
+  },
+  "require": {
+    "php": ">=7.2",
+    "web-autoresource/war-lib-6": ">=6.72.0",
+    "pear/spreadsheet_excel_writer": "0.9.*",
+    "exment-git/spout": ">=3.3",
+    "ext-mbstring": "*"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^8.5",
+    "symfony/var-dumper": "^4.3",
+    "monolog/monolog": "^1.23"
+  },
+  "minimum-stability": "dev"
+}
