@@ -69,16 +69,6 @@ catch(Exception $ex){
 }
 ```
 
-## Посмотреть как работает в консоли
-```bash
-$ codetools php ./sandbox/example.php
-```
-
-## Протестировать unit
-```bash
-$ codetools php ./vendor/bin/phpunit --bootstrap ./tests/bootstrap.php --configuration ./tests/phpunit.xml --coverage-text
-```
-
 ## Производительность (i3-4150 @ 3.5GHz, Windows 10, php 7.2.30, opcache.enable)
 Замеры | csv | txt | xml | xml2 | xls | xlsx
 --- | --- | --- | --- |--- |--- |---
